@@ -7,7 +7,7 @@ require (
 	github.com/beevik/ntp v0.3.0
 	github.com/blang/semver/v4 v4.0.0
 	github.com/caarlos0/env/v6 v6.9.3
-	github.com/cenkalti/rpc2 v0.0.0-20210604223624-c1acbc6ec984
+	github.com/cenkalti/rpc2 v1.0.8
 	github.com/cespare/xxhash v1.1.0
 	github.com/chzyer/readline v1.5.0
 	github.com/creachadair/jrpc2 v0.36.0
@@ -45,8 +45,7 @@ require (
 
 require (
 	github.com/BurntSushi/toml v1.1.0 // indirect
-	github.com/cenk/hub v1.0.1 // indirect
-	github.com/cenkalti/hub v1.0.1 // indirect
+	github.com/cenkalti/hub v1.0.2 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/golang/protobuf v1.5.2 // indirect
 	github.com/klauspost/compress v1.10.3 // indirect
