@@ -1,6 +1,6 @@
 module github.com/stratumfarm/derohe
 
-go 1.18
+go 1.25
 
 require (
 	github.com/VictoriaMetrics/metrics v1.18.1
@@ -49,7 +49,7 @@ require (
 	github.com/cenkalti/hub v1.0.1 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/golang/protobuf v1.5.2 // indirect
-	github.com/klauspost/compress v1.10.3 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/klauspost/cpuid/v2 v2.0.6 // indirect
 	github.com/onsi/gomega v1.19.0 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
